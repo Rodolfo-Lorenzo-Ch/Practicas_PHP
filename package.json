@@ -1,0 +1,20 @@
+{
+  "name": "practicas_php",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Rodolfo-Lorenzo-Ch/Practicas_PHP.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/Rodolfo-Lorenzo-Ch/Practicas_PHP/issues"
+  },
+  "homepage": "https://github.com/Rodolfo-Lorenzo-Ch/Practicas_PHP#readme",
+  "description": ""
+}
